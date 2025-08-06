@@ -1,0 +1,56 @@
+Lista Completa de Colunas para a Tabela 'leads':
+
+--------------------------------------------------------------------
+Nome da Coluna       Tipo de Dado       Nulo?   Valor Padrão
+--------------------------------------------------------------------
+id                   uuid               Não     uuid_generate_v4()
+nome_empresa         text               Não     N/A
+produto_marketing    text               Sim     N/A
+nicho                text               Não     N/A
+data_hora_compra     timestamp with time zone Sim     N/A
+horario_compra       text               Sim     N/A
+valor_pago_lead      numeric            Sim     N/A
+tipo_lead            text               Sim     N/A
+faturamento          text               Sim     N/A
+canal                text               Sim     N/A
+nivel_urgencia       text               Sim     N/A
+regiao               text               Sim     N/A
+cidade               text               Sim     N/A
+cnpj                 text               Sim     N/A
+nome_contato         text               Não     N/A
+cargo_contato        text               Sim     N/A
+email                text               Não     N/A
+email_corporativo    boolean            Sim     N/A
+telefone             text               Sim     N/A
+sdr                  text               Não     N/A
+closer               text               Sim     N/A
+arrematador          text               Sim     N/A
+tipo_oferta          text               Sim     N/A
+produto              text               Sim     N/A
+anuncios             boolean            Sim     N/A
+status               text               Não     'BACKLOG'::text
+observacoes          text               Sim     N/A
+data_ultimo_contato  timestamp with time zone Sim     N/A
+motivo_perda_pv      text               Sim     N/A
+tem_comentario_lbf   boolean            Sim     false
+investimento_trafego text               Sim     N/A
+ticket_medio         text               Sim     N/A
+qtd_lojas            text               Sim     N/A
+qtd_vendedores       text               Sim     N/A
+conseguiu_contato    boolean            Sim     false
+reuniao_agendada     boolean            Sim     false
+reuniao_realizada    boolean            Sim     false
+valor_proposta       numeric            Sim     N/A
+valor_venda          numeric            Sim     N/A
+data_venda           date               Sim     N/A
+data_fechamento      date               Sim     N/A
+fee                  numeric            Sim     N/A
+escopo_fechado       text               Sim     N/A
+fee_total            numeric            Sim     N/A
+venda_via_jasson_co  boolean            Sim     false
+comissao_sdr         numeric            Sim     N/A
+comissao_closer      numeric            Sim     N/A
+status_comissao      text               Sim     N/A
+created_at           timestamp with time zone Sim     now()
+updated_at           timestamp with time zone Sim     now()
+--------------------------------------------------------------------
